@@ -1,0 +1,44 @@
+:root {
+  /* Color — inspired by hospital wayfinding signage boards */
+  --color-bg: #f6f4ee;
+  --color-surface: #ffffff;
+  --color-surface-sunken: #f0eee5;
+  --color-ink: #182233;
+  --color-ink-soft: #4d5769;
+  --color-navy: #10233f;
+  --color-navy-soft: #1c3457;
+  --color-line: #ddd6c6;
+  --color-line-strong: #c7bfa9;
+
+  /* Signage tier colors — reused for rating tiers & status */
+  --tier-good: #1f8a6e;
+  --tier-good-bg: #e4f3ee;
+  --tier-mid: #c98a1c;
+  --tier-mid-bg: #f8eedc;
+  --tier-low: #c1502e;
+  --tier-low-bg: #f8e6e0;
+
+  --color-focus: #2f6fed;
+
+  /* Type */
+  --font-display: 'Space Grotesk', 'Segoe UI', sans-serif;
+  --font-body: 'Inter', 'Segoe UI', sans-serif;
+  --font-mono: 'IBM Plex Mono', 'SFMono-Regular', Menlo, monospace;
+
+  /* Scale */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+  --space-8: 64px;
+
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 14px;
+
+  --shadow-card: 0 1px 2px rgba(16, 35, 63, 0.06), 0 6px 20px rgba(16, 35, 63, 0.05);
+  --shadow-modal: 0 20px 60px rgba(16, 35, 63, 0.25);
+}
